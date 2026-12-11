@@ -23,7 +23,7 @@ An interactive Power BI dashboard for exploring student academic performance, at
 | Pass Rate | 65.04% |
 | Attendance Rate | 91.03% |
 
-*Values reflect the overall dashboard view and change with applicable filters.*
+
 
 ---
 
@@ -38,7 +38,8 @@ Provides a high-level view of academic performance and student outcomes.
 - Behavioral distribution and attendance by gender
 - Student performance details with conditional formatting
 
-[📷 View Executive Overview](PASTE_SCREENSHOT_1_LINK_HERE)
+<img width="964" height="512" alt="Page 1" src="https://github.com/user-attachments/assets/1d5f0627-0612-497f-b50c-cbcb35998e70" />
+
 
 ### 02 — Attendance & Behavior
 
@@ -49,7 +50,8 @@ Explores attendance patterns and student behavior across classes and sections.
 - Monthly attendance trends and class-wise comparisons
 - Behavior distribution and class-section summary matrix
 
-[📷 View Attendance & Behavior](PASTE_SCREENSHOT_2_LINK_HERE)
+<img width="901" height="517" alt="Page 2" src="https://github.com/user-attachments/assets/d7b129a5-ff8e-4478-b945-aaadb072dacb" />
+
 
 ### 03 — Student Profile
 
@@ -61,7 +63,8 @@ Provides a more detailed view of academic results and individual student perform
 - Subject performance by term and score distribution
 - Detailed examination records and performance categories
 
-[📷 View Student Profile](PASTE_SCREENSHOT_3_LINK_HERE)
+<img width="891" height="509" alt="Page 3" src="https://github.com/user-attachments/assets/af854606-582d-47a2-aeea-727ccf50918a" />
+
 
 ---
 
@@ -101,12 +104,6 @@ Provides a more detailed view of academic results and individual student perform
 
 ---
 
-## 🎥 Dashboard Demonstration
-
-[▶️ Watch the Full Dashboard Walkthrough](PASTE_VIDEO_LINK_HERE)
-
----
-
 ## 🚀 How to Explore the Report
 
 1. Download the `.pbix` file from this repository once uploaded.
@@ -116,7 +113,7 @@ Provides a more detailed view of academic results and individual student perform
 5. Right-click a student in the overview table and select **Drill through → Student Profile**.
 6. Hover over a subject bar to view the custom academic tooltip.
 
-If refreshing the report, update the source file paths in Power Query if needed.
+
 
 ---
 
